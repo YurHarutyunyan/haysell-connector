@@ -1,0 +1,17 @@
+server:
+  port: ${SERVER_PORT:9877}
+  servlet:
+    encoding:
+      charset: utf-8
+
+spring:
+  application:
+    name: haysell-connector
+
+haysell:
+  token: ${HAYSELL_TOKEN:}
+  profile-id: ${HAYSELL_PROFILE_ID:3224}
+
+backend:
+  internal-url: ${BACKEND_INTERNAL_URL:http://localhost:9876}
+  internal-token: ${BACKEND_INTERNAL_TOKEN:}
